@@ -11,6 +11,5 @@ If you want to convert file using the data translation api you have to give it t
 There are two python API\s for 3ds Max: MaxPlus and pymxs:
 * I couldn't find how to load and save .max file in MaxPlus so ended up using MaxPlus.Core.EvalMAXScript(), that works but is a bit ugly
 * to find what i was looking for I used the following python code:  
-`for element in dir(pymxs.runtime):`  
-    `   print element`  
+`for element in dir(pymxs.runtime): print element`  
 * thanks Denis!
