@@ -2,8 +2,11 @@ In order to show the data in the Forge viewer you need an extension.
 It shows the selected object name and the matching data from the external source
 
 First we need to get the selection:
-`var t = this.viewer.getSelection();`
+```
+var t = this.viewer.getSelection();
+```
 
+Then we loop through the model tree, starting with the root. For all children we get their children and if the current child is the one we just selected in the UI we store the parent. There must be a better way...
 ```
 var instanceTree = this.viewer.model.getData().instanceTree;
 var rootId = instanceTree.getRootId();
@@ -18,20 +21,22 @@ instanceTree.enumNodeChildren(rootId, function(childId)
 		}
 	})
 });
-```
-	
-```
 this.viewer.getProperties(theOneWeWant,nhdatasuccess,nhdatafailed);
+```
+
+This is the success callback for getProperties(), it strips off the UUID from the name and shows that in the extension's MySelectionValue element, using the UUID it requests the info from the external data source and also shows that.
+```
 nhdatasuccess = function(data)
 {
-	 var domElem2 = document.getElementById('nhdata');
-	 domElem2.innerText = "success";
 	 var domElem = document.getElementById('MySelectionValue');
 	 var v2=data.name.slice(0,-36)+" [uuid="+data.name.slice(-32)+"]";
 	 domElem.innerText = v2;
+
+	 // and this is where the code to grab the data should have been...
 }
 ```
 
+And the failed callback, which just tells the user that there isn't anything selected.
 ```
 nhdatafailed = function(data)`
 {`
