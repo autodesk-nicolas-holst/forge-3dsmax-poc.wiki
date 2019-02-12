@@ -11,21 +11,21 @@ It shows the selected object name and the matching data from the external source
 	
 `instanceTree.enumNodeChildren(rootId, function(childId) `
 
-	`{`
+`	{`
 
-	`instanceTree.enumNodeChildren(childId, function(childId2)`
+`	instanceTree.enumNodeChildren(childId, function(childId2)`
 
-	`{`
+`	{`
 
-		`if (childId2==t[0])`
+`		if (childId2==t[0])`
 
-		`{`
+`		{`
 
-			`theOneWeWant=childId;`
+`			theOneWeWant=childId;`
 
-		`}`
+`		}`
 
-	`})`
+`	})`
 
 `});`
 	
@@ -36,15 +36,15 @@ It shows the selected object name and the matching data from the external source
 
 `{`
 
-	 `var domElem2 = document.getElementById('nhdata');`
+`	 var domElem2 = document.getElementById('nhdata');`
 
-	 `domElem2.innerText = "success";`
+`	 domElem2.innerText = "success";`
 
- 	 `var domElem = document.getElementById('MySelectionValue');`
+`	 var domElem = document.getElementById('MySelectionValue');`
 
-	 `var v2=data.name.slice(0,-36)+" [uuid="+data.name.slice(-32)+"]";`
+`	 var v2=data.name.slice(0,-36)+" [uuid="+data.name.slice(-32)+"]";`
 
-	 `domElem.innerText = v2;		 `
+`	 domElem.innerText = v2;		 `
 
 `}`
 
@@ -53,8 +53,8 @@ It shows the selected object name and the matching data from the external source
 
 `{`
 
-	 `var domElem = document.getElementById('MySelectionValue');`
+`	var domElem = document.getElementById('MySelectionValue');`
 
-	 `domElem.innerText = "empty selection";	`
+`	domElem.innerText = "empty selection";	`
 
 `}`
