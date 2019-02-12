@@ -4,19 +4,19 @@ It shows the selected object name and the matching data from the external source
 First we need to get the selection:
 `var t = this.viewer.getSelection();`
 
-`var instanceTree = this.viewer.model.getData().instanceTree;`
-`var rootId = instanceTree.getRootId();`
-`var theOneWeWant=-1;`
-`instanceTree.enumNodeChildren(rootId, function(childId) `
-`	{`
-`	instanceTree.enumNodeChildren(childId, function(childId2)`
-`	{`
-`		if (childId2==t[0])`
-`		{`
-`			theOneWeWant=childId;`
-`		}`
-`	})`
-`});`
+`var instanceTree = this.viewer.model.getData().instanceTree;
+var rootId = instanceTree.getRootId();
+var theOneWeWant=-1;
+instanceTree.enumNodeChildren(rootId, function(childId) 
+	{
+	instanceTree.enumNodeChildren(childId, function(childId2)
+	{
+		if (childId2==t[0])
+		{
+			theOneWeWant=childId;
+		}
+	})
+});`
 	
 
 `this.viewer.getProperties(theOneWeWant,nhdatasuccess,nhdatafailed);`
