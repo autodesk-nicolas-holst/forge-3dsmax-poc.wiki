@@ -23,3 +23,5 @@ If a model has already been converted you don't get a 200 as a result, instead y
 * it also took a while to hit the issue as I'd upload a new file and then try to view it, once I was done I deleted the file before the next round of testing...
 * took a while to spot this in the documentation
 
+Making changes to the Forge extension:
+When reloading the page in the web browser use Shift-F5 if you also want it to reload the extension js files
