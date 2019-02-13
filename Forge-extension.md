@@ -32,7 +32,10 @@ nhdatasuccess = function(data)
 	 var v2=data.name.slice(0,-36)+" [uuid="+data.name.slice(-32)+"]";
 	 domElem.innerText = v2;
 
-	 // and this is where the code to grab the data should have been...
+ 	 var req=new XMLHttpRequest();
+	 req.addEventListener("load",nhrequest);
+	 req.open("GET","http://localhost:81/get_data.php?uuid="+uuid);
+	 req.send();
 }
 ```
 
@@ -42,5 +45,15 @@ nhdatafailed = function(data)`
 {`
 	var domElem = document.getElementById('MySelectionValue');
 	domElem.innerText = "empty selection";
+}
+```
+
+The request listener appends whatever it receives to the inner html of the element used to display the info.
+```
+function nhrequest()
+{
+	 var domElem = document.getElementById('MySelectionValue');
+	 
+	 domElem.innerText += this.responseText;
 }
 ```
