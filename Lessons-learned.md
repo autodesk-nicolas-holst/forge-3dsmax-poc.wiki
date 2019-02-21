@@ -25,3 +25,6 @@ If a model has already been converted you don't get a 200 as a result, instead y
 
 Making changes to the Forge extension:
 When reloading the page in the web browser use Shift-F5 if you also want it to reload the extension js files
+
+Totally random crashes on lines where you print stuff:
+Don't print stuff... seems that if this happens from the wrong thread it makes 3ds Max rather unhappy.
