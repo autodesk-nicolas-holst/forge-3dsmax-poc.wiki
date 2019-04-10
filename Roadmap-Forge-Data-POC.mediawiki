@@ -1,4 +1,4 @@
-Currently available:
+'''Currently available:'''
 * 3ds Max UI
 * Upload 3ds Max files to Forge
 * Download 3ds Max files from forge
@@ -7,14 +7,15 @@ Currently available:
 * Show external data on objects in forge viewer
 
 
-April: Edit data outside of the DCC (3ds Max)
+'''April: Edit data outside of the DCC (3ds Max)'''
 * In progress
 ** Webpage to edit external data
 * Concept stage:
 ** Button in the DCC to open the webpage with external data
 ** Webpage to select which objects external data to edit
 
-May: Extract / Apply applicable external data to the DCC (3ds Max)
+
+'''May: Extract / Apply applicable external data to the DCC (3ds Max)'''
 * Done:
 ** Python script to extract data
 ** Python script to apply data
@@ -23,7 +24,7 @@ May: Extract / Apply applicable external data to the DCC (3ds Max)
 ** Convert the maxscript Design Automation sample to python
 ** Run the scripts through Forge Design Automation
 
-June: Add Maya support
+'''June: Add Maya support'''
 * Concept stage:
 ** Port Qt IUIs to Maya
 ** Create upload to forge for Maya (save both an fbx and the ma/mb file so we can show it in the viewer)
@@ -32,7 +33,8 @@ June: Add Maya support
 ** Python script to extract data to Maya file
 ** Python script to apply data to Maya file
 
-Design question:
+
+'''Design question:'''
 * Do we want to make the system DCC independent?
 ** Concept 1:
 *** No
@@ -46,7 +48,8 @@ Design question:
 *** Refactor the save operation so it becomes an export to fbx instead
 *** Both 3ds Max and Maya will export and import fbx files only, no native DCC files are stored on forge
 
-July: refactor file approach to make fbx the single source of truth on the DCC side
+
+'''July: refactor to fit the new design'''
 * Concept stage2:
 ** 3ds Max: 
 *** add display of the fbx files from Maya
@@ -54,13 +57,3 @@ July: refactor file approach to make fbx the single source of truth on the DCC s
 *** when you upload the file it’s now a 3ds Max file which is no longer accessible to Maya
 ** Concept stage3:
 *** Add the same fbx support to 3ds Max and remove the saving of max files , that way Maya can open 3ds Max files
-	
-
-
-
-
-
-
-
-
-
