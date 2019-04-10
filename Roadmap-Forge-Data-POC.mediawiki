@@ -11,7 +11,8 @@
 * In progress
 ** Webpage to edit external data
 * Concept stage:
-** Button in the DCC to open the webpage with external data
+** Button in the DCC to open the web page with external data
+** Button in the forge viewer to open the web page with external data (pre-filtered for the current object)
 ** Webpage to select which objects external data to edit
 
 
