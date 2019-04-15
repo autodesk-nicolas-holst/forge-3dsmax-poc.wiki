@@ -74,11 +74,13 @@
 '''Future directions:'''
 * Design Automation:
 ** use DA to do the face_count_analysis and populate the database with the information
-* replace heavy geometry with optimzied models from the library
-
+** Automating Revit visualisation
+**^ replace heavy geometry with optimzied models from the object library
+*** replace materials from the material library
+*** use the data prep maxscripts to automatically optimize the max file (whenever the rvt file is updated)
 
 * Add more Autodesk applications:
-** use dynamo in revit to implement the sane functionality as for 3ds Max maya
+** use dynamo in revit to implement the sane functionality as for 3ds Max & Maya
 
 
 * Add more databases:
