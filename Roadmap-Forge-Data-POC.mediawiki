@@ -54,6 +54,9 @@
 *** Give the user the option to select which file to open in the web viewer/DCC 
 
 
+'''Preferred option is #4'''
+
+
 '''July: refactor to fit the new design'''
 * Concept stage2:
 ** 3ds Max: 
