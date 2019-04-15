@@ -6,7 +6,7 @@
 * Open 3ds Max files in forge viewer
 * Show external data on objects in forge viewer
 
-
+  
 '''April: Edit data outside of the DCC (3ds Max)'''
 * In progress
 ** Webpage to edit external data
@@ -15,7 +15,7 @@
 ** Button in the forge viewer to open the web page with external data (pre-filtered for the current object)
 ** Webpage to select which objects external data to edit
 
-
+  
 '''May: Extract / Apply applicable external data to the DCC (3ds Max)'''
 * Done:
 ** Python script to extract data
@@ -25,7 +25,7 @@
 ** Convert the maxscript Design Automation sample to python
 ** Run the scripts through Forge Design Automation
 
-
+  
 '''June: Add Maya support'''
 * Concept stage:
 ** Port Qt IUIs to Maya
@@ -35,7 +35,7 @@
 ** Python script to extract data to Maya file
 ** Python script to apply data to Maya file
 
-
+  
 '''Design question:'''
 * Do we want to make the system DCC independent?
 ** Concept 1:
@@ -54,10 +54,10 @@
 *** Sames as 3 but now also store the original scene file(s)
 *** Give the user the option to select which file to open in the web viewer/DCC 
 
-
-'''Preferred option is #4'''
   
+'''Preferred option is #4'''
 
+  
 '''July: refactor to fit the new design'''
 * Concept stage2:
 ** 3ds Max: 
@@ -70,13 +70,16 @@
 *** Add the same fbx support to 3ds Max 
 *** Add a way to select which filetype to open in case there are multiple (defaults to fbx, alternative would be the native DCC format
 
+  
 '''Future directions:'''
 * Design Automation:
 ** use DA to do the face_count_analysis and populate the database with the information
 * replace heavy geometry with optimzied models from the library
 
+
 * Add more Autodesk applications:
 ** use dynamo in revit to implement the sane functionality as for 3ds Max maya
+
 
 * Add more databases:
 ** direct SQL database access
