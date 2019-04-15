@@ -65,7 +65,9 @@
 *** when you upload the file it’s now a 3ds Max file which is no longer accessible to Maya
 ** Concept stage3:
 *** Add the same fbx support to 3ds Max and remove the saving of max files , that way Maya can open 3ds Max files
-
+** Concept stage4:
+*** Add the same fbx support to 3ds Max 
+*** Add a way to select which filetype to open in case there are multiple (defaults to fbx, alternative would be the native DCC format
 
 '''Future directions:'''
 * Design Automation:
