@@ -48,6 +48,10 @@
 *** Yes, fully DCC independent
 *** Refactor the save operation so it becomes an export to fbx instead
 *** Both 3ds Max and Maya will export and import fbx files only, no native DCC files are stored on forge
+** Concept 4:
+*** Yes, fully DCC independent + store native scene
+*** Sames as 3 but now also store the original scene file(s)
+*** Give the user the option to select which file to open in the web viewer/DCC 
 
 
 '''July: refactor to fit the new design'''
