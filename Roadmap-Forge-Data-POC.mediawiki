@@ -58,3 +58,17 @@
 *** when you upload the file it’s now a 3ds Max file which is no longer accessible to Maya
 ** Concept stage3:
 *** Add the same fbx support to 3ds Max and remove the saving of max files , that way Maya can open 3ds Max files
+
+
+'''Future directions:'''
+* Design Automation:
+** use DA to do the face_count_analysis and populate the database with the information
+* replace heavy geometry with optimzied models from the library
+
+* Add more Autodesk applications:
+** use dynamo in revit to implement the sane functionality as for 3ds Max maya
+
+* Add more databases:
+** direct SQL database access
+** Shotgun
+
