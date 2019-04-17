@@ -29,7 +29,7 @@
   
 '''June: Add Maya support'''
 * Concept stage:
-** Port Qt IUIs to Maya
+** Port Qt UIs to Maya
 ** Create upload to forge for Maya (save both an fbx and the ma/mb file so we can show it in the viewer)
 *** Add a “have matching fbx file” property to the ma/mb file and “have ma/mb file” to the fbx file
 ** Create download from forge for Maya (just grab the ma/mb file)
