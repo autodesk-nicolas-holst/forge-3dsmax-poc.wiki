@@ -88,3 +88,7 @@
 ** direct SQL database access
 ** Shotgun
 
+'''Would be nice to add:'''
+* web pages:
+** show object and file name instead of uuid if present, requires those to be properties so they can be looked up by uuid
+** style sheets for the php files
