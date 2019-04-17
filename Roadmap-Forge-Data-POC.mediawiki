@@ -10,12 +10,13 @@
 '''April: Edit data outside of the DCC (3ds Max)'''
 * Done:
 ** Webpage to edit external data
-* In progress
 ** Button in the forge viewer to open the web page with external data (pre-filtered for the current object)
+
+* In progress:
+** Webpage to select which objects external data to edit
 
 * Concept stage:
 ** Button in the DCC to open the web page with external data
-** Webpage to select which objects external data to edit
 
   
 '''May: Extract / Apply applicable external data to the DCC (3ds Max)'''
