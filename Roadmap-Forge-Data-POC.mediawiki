@@ -20,8 +20,9 @@
 ** Python script to extract data
 ** Python script to apply data
 ** Maxscript Design automation sample
-* Concept stage:
 ** Convert the maxscript Design Automation sample to python
+
+* Concept stage:
 ** Run the scripts through Forge Design Automation
 
   
